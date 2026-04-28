@@ -1,0 +1,32 @@
+{
+  "baseurl": "http://192.168.0.28:8881",
+  "api": [
+    {
+      "name": "getBookList",
+      "url": "/api/Login/GetBookInfo",
+      "method": "GET",
+      "result": "Book",
+      "isList": true,
+      "params": [
+        {
+          "param": "UserCode",
+          "value": ""
+        }
+      ],
+      "resultJson": "[\n  {\n    \"BookId\": \"123\",\n    \"BookName\": \"测试账套1\",\n    \"LoginToken\": \"xxx\"\n  },\n  {\n    \"BookId\": \"456\",\n    \"BookName\": \"测试账套2\",\n    \"LoginToken\": \"yyy\"\n  }\n]"
+    },
+    {
+      "name": "getOrgList",
+      "url": "/api/Login/GetOrgList",
+      "method": "GET",
+      "result": "Org",
+      "isList": true,
+      "params": [
+        {
+          "param": "BookId",
+          "value": ""
+        }
+      ],
+      "resultJson": "[\n  {\n    \"OrgId\": \"1\",\n    \"OrgCode\": \"Nanjing\",\n    \"OrgName\": \"南京公司\"\n  },\n  {\n    \"OrgId\": \"2\",\n    \"OrgCode\": \"Shanghai\",\n    \"OrgName\": \"上海公司\"\n  }\n]"
+    }
+}

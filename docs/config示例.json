@@ -1,0 +1,53 @@
+{
+  "basicConfig": {
+    "width": 1024,
+    "height": 768,
+    "themeColor": "#000000",
+    "screenOrientation": "landscape/portrait",
+    "desc": "a demo config",
+    "appVersion": "1.1.1",
+    "launchView": "@view/MainActivity"
+  },
+  "netConfig": {
+    "baseurl": "http://192.168.0.24:5020/",
+    "api": [
+      {
+        "name": "login",
+        "url": "/api/login",
+        "method": "get",
+        "params": [
+          [
+            {
+              "param": "userId",
+              "type": "String"
+            },
+            {
+              "param": "bookId",
+              "type": "Int"
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "activityConfig": [
+    {
+      "page": {
+        "title": "首页",
+        "activityName": "MainActivity",
+        "background": "@file/"
+      },
+      "view": [
+        {
+          "viewType": "isdnTitleBar",
+          "x": 0,
+          "y": 0,
+          "width": 1024,
+          "height": 46,
+          "title": "首页Title",
+          "leading": "@file/arrow_back"
+        }
+      ]
+    }
+  ]
+}

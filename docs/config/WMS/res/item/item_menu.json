@@ -1,0 +1,42 @@
+{
+  "page": {
+    "title": "MenuItem",
+    "name": "Menu Item",
+    "background": "@color/white"
+  },
+  "view": [
+    {
+      "viewType": "LinearLayout",
+      "width": -2,
+      "height": 80,
+      "marginRight": 12,
+      "gravity": "center",
+      "cornerRadius": 12,
+      "background": "@color/lightBlue",
+      "orientation": "vertical",
+      "child": [
+        {
+          "viewType": "ImageView",
+          "width": -1,
+          "height": 46,
+          "src": "@img/cats.jpg",
+          "scaleType": "center_crop",
+          "cornerRadius": 12
+        },
+        {
+          "viewType": "TextView",
+          "id": "menu",
+          "width": -2,
+          "weight": 1,
+          "height": 0,
+          "gravity": "start",
+          "text": "@field/label",
+          "textSize": 12,
+          "textColor": "#000000",
+          "textAlign": "center",
+          "fontWeight": "normal"
+        }
+      ]
+    }
+  ]
+}

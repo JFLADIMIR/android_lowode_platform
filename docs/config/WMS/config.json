@@ -1,0 +1,10 @@
+{
+  "basicConfig": {
+    "width": 1024,
+    "height": 768,
+    "themeColor": "#188973",
+    "desc": "WMS",
+    "defaultLang": "en",
+    "launchView": "@activity/LoginActivity"
+  }
+}

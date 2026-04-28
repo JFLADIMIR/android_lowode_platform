@@ -1,0 +1,74 @@
+{
+  "page": {
+    "title": "菜单页面",
+    "activityName": "ManuActivity",
+    "background": "@color/white"
+  },
+  "view": [
+    {
+      "id": "TitleBar",
+      "viewType": "isdnTitleBar",
+      "width": -1,
+      "height": 60,
+      "elevation": 4,
+      "background": "@color/orange",
+      "title": "菜单页",
+      "titleSize": 16,
+      "titleColor": "@color/black",
+      "subTitle": "Owner",
+      "subTitleSize": 12,
+      "subTitleColor": "@color/gray"
+    },
+    {
+      "viewType": "RecyclerView",
+      "id": "menu_recycler",
+      "width": -1,
+      "height": 0,
+      "weight": 1,
+      "padding": 12,
+      "divider": 4,
+      "manager": "grid",
+      "orientation": "vertical",
+      "background": "@color/white",
+      "span": 4,
+      "layout": "item_menu.json"
+    },{
+      "viewType": "isdnBottomBar",
+      "width": -1,
+      "height": 60,
+      "marginTop": 12,
+      "elevation": 4,
+      "background": "#1B9D84",
+      "child": [
+        {
+          "viewType": "TextView",
+          "width": 0,
+          "height": 46,
+          "text": "加载列表1",
+          "textColor": "#333333",
+          "fontWeight": "normal",
+          "cornerRadius": 6,
+          "marginRight": 12,
+          "weight": 1,
+          "background": "#eaeaea",
+          "actionDesc": "ManuActivity",
+          "action": "@userfunc/initData"
+        },
+        {
+          "viewType": "TextView",
+          "width": 0,
+          "height": 46,
+          "text": "加载列表2",
+          "textSize": 16,
+          "textColor": "#333333",
+          "background": "#eaeaea",
+          "cornerRadius": 6,
+          "weight": 1,
+          "actionDesc": "ManuActivity",
+          "action": "@userfunc/loadListData2",
+          "fontWeight": "bold"
+        }
+      ]
+    }
+  ]
+}

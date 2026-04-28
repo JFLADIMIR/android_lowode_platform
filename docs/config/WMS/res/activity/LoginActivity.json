@@ -1,0 +1,212 @@
+{
+  "page": {
+    "title": "登录页",
+    "name": "LoginActivity",
+    "background": "@img/login_bg.png"
+  },
+  "data": [],
+  "view": [
+    {
+      "viewType": "TextView",
+      "width": -2,
+      "height": -2,
+      "id": "header_name_en_tv",
+      "text": "WMS",
+      "textSize": 18,
+      "background": "#eaeaea",
+      "textColor": "#FFFFFF",
+      "fontWeight": "bold",
+      "gravity": "center",
+      "actionDesc": "LoginActivity",
+      "marginTop": 40,
+      "marginLeft": 30
+    },
+    {
+      "viewType": "TextView",
+      "width": -2,
+      "height": -2,
+      "id": "header_name_cn_tv",
+      "text": "@string/wms",
+      "textSize": 14,
+      "textColor": "#FFFFFF",
+      "gravity": "center",
+      "actionDesc": "LoginActivity",
+      "marginTop": 12,
+      "marginLeft": 30
+    },
+    {
+      "viewType": "LinearLayout",
+      "width": -1,
+      "height": -2,
+      "id": "login_version_linear",
+      "gravity": "start",
+      "marginTop": 12,
+      "marginLeft": 12,
+      "direction": "horizontal",
+      "child": [
+        {
+          "viewType": "TextView",
+          "width": -2,
+          "height": -2,
+          "id": "login_version_label",
+          "text": "Version: ",
+          "textSize": 14,
+          "textColor": "#FFFFFF",
+          "fontWeight": "normal",
+          "gravity": "center"
+        },
+        {
+          "viewType": "TextView",
+          "width": -2,
+          "height": -2,
+          "id": "header_version_tv",
+          "textSize": 14,
+          "textColor": "#FFFFFF",
+          "gravity": "center",
+          "paddingTop": 4,
+          "paddingRight": 4,
+          "paddingBottom": 4,
+          "paddingLeft": 4
+        }
+      ]
+    },
+    {
+      "viewType": "LinearLayout",
+      "width": -1,
+      "height": 0,
+      "id": "login_content",
+      "background": "#eaeaea",
+      "gravity": "center_horizontal",
+      "cornerRadius": 6,
+      "paddingTop": 30,
+      "paddingRight": 20,
+      "paddingBottom": 20,
+      "paddingLeft": 30,
+      "marginTop": 20,
+      "marginRight": 30,
+      "marginLeft": 30,
+      "direction": "vertical",
+      "weight": 1,
+      "child": [
+        {
+          "viewType": "TextView",
+          "width": -1,
+          "height": -2,
+          "id": "textview_3_0",
+          "text": "@string/welcome_login",
+          "textSize": 30,
+          "textColor": "#000000",
+          "fontWeight": "bold",
+          "gravity": "start"
+        },
+        {
+          "viewType": "EditText",
+          "width": -1,
+          "height": 46,
+          "id": "login_username",
+          "background": "#f6f6f6",
+          "text": "demo",
+          "textSize": 14,
+          "textColor": "#333333",
+          "fontWeight": "normal",
+          "gravity": "start",
+          "paddingTop": 4,
+          "paddingRight": 12,
+          "paddingBottom": 4,
+          "paddingLeft": 12,
+          "marginTop": 30,
+          "weight": 2,
+          "listener": "userName",
+          "dataBinding": "userName",
+          "listenLogic": "@logic/get_book_id_and_save"
+        },
+        {
+          "viewType": "EditText",
+          "width": -1,
+          "height": 46,
+          "id": "login_userpswd",
+          "background": "#f6f6f6",
+          "text": "123456",
+          "textSize": 14,
+          "textColor": "#333333",
+          "fontWeight": "normal",
+          "gravity": "start",
+          "paddingTop": 4,
+          "paddingRight": 12,
+          "paddingBottom": 4,
+          "paddingLeft": 12,
+          "marginTop": 20,
+          "listener": "password"
+        },
+        {
+          "viewType": "Spacer",
+          "width": -1,
+          "height": 0,
+          "id": "spacer_3_3",
+          "weight": 1
+        },
+        {
+          "viewType": "TextView",
+          "width": -1,
+          "height": -2,
+          "id": "login_confirm",
+          "background": "#000000",
+          "text": "@string/login",
+          "textSize": 14,
+          "cornerRadius": 6,
+          "textColor": "#FFFFFF",
+          "gravity": "center",
+          "paddingTop": 12,
+          "paddingBottom": 12,
+          "marginTop": 40
+        }
+      ]
+    },
+    {
+      "viewType": "LinearLayout",
+      "width": -1,
+      "height": 80,
+      "id": "login_option_linear",
+      "gravity": "center_vertical",
+      "marginTop": 12,
+      "marginRight": 30,
+      "marginBottom": 40,
+      "marginLeft": 30,
+      "direction": "horizontal",
+      "child": [
+        {
+          "viewType": "TextView",
+          "width": 0,
+          "height": 46,
+          "id": "login_option1",
+          "background": "@color/orange",
+          "text": "@string/switch_language",
+          "textSize": 14,
+          "textColor": "#FFFFFF",
+          "fontWeight": "normal",
+          "gravity": "center",
+          "cornerRadius": 100,
+          "action": "@func/switchLanguage",
+          "marginRight": 20,
+          "weight": 1
+        },
+        {
+          "viewType": "TextView",
+          "width": 0,
+          "height": 46,
+          "id": "login_option2",
+          "background": "@color/orange",
+          "text": "@string/switch_language",
+          "textSize": 14,
+          "cornerRadius": 6,
+          "textColor": "#FFFFFF",
+          "fontWeight": "normal",
+          "gravity": "center",
+          "action": "@func/switchLanguageFromI18N",
+          "marginLeft": 20,
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

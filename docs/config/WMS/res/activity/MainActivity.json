@@ -1,0 +1,176 @@
+{
+  "page": {
+    "title": "首页",
+    "activityName": "MainActivity",
+    "background": "@color/white"
+  },
+  "view": [
+    {
+      "id": "TitleBar",
+      "viewType": "isdnTitleBar",
+      "width": -2,
+      "height": 60,
+      "elevation": 4,
+      "background": "@color/white",
+      "title": "MainActivity",
+      "titleSize": 16,
+      "titleColor": "@color/black",
+      "subTitle": "Owner",
+      "subTitleSize": 12,
+      "subTitleColor": "@color/orange",
+      "leading": "@img/icon_return.png"
+    },
+    {
+      "id": "header_1",
+      "viewType": "LinearLayout",
+      "width": -2,
+      "height": 200,
+      "marginLeft": 40,
+      "marginRight": 40,
+      "padding": 12,
+      "cornerRadius": 6,
+      "background": "@color/orange",
+      "orientation": "horizontal",
+      "scrollAble": true,
+      "child": [
+        {
+          "viewType": "TextView",
+          "width": -1,
+          "height": 46,
+          "text": "@string/isdn",
+          "textSize": 16,
+          "textColor": "#333333",
+          "gravity": "center",
+          "fontWeight": "normal",
+          "action": "@func/showToast",
+          "actionDesc": "1111111"
+        },
+        {
+          "viewType": "ImageView",
+          "width": 200,
+          "height": -1,
+          "cornerRadius": 12,
+          "background": "@color/deepGreen",
+          "scaleType": "center_crop",
+          "action": "@userfunc/controlState",
+          "actionDesc": "MainActivity",
+          "src": "@img/cats.jpg"
+        }
+      ]
+    },
+    {
+      "viewType": "Spacer",
+      "background": "@color/lightBlue",
+      "width": -2,
+      "height": 10
+    },
+    {
+      "viewType": "LinearLayout",
+      "width": -2,
+      "height": -2,
+      "padding": 12,
+      "background": "@color/white",
+      "orientation": "vertical",
+      "scrollAble": true,
+      "child": [
+        {
+          "viewType": "Spacer",
+          "background": "@color/darkGreen",
+          "width": -2,
+          "height": 2
+        },
+        {
+          "viewType": "Switch",
+          "id": "switch_01",
+          "width": -2,
+          "height": 46,
+          "paddingLeft": 12,
+          "paddingRight": 12,
+          "text": "LowCode",
+          "marginTop": 12,
+          "marginLeft": 0,
+          "marginRight": 50,
+          "textSize": 16,
+          "checked": "@logic/logic_state",
+          "listener": "stateChange",
+          "listenerDesc": "Switch state changed: ",
+          "textColor": "#333333",
+          "gravity": "center",
+          "fontWeight": "normal"
+        },
+        {
+          "viewType": "Spacer",
+          "width": -2,
+          "background": "@color/darkGreen",
+          "height": 4
+        },
+        {
+          "viewType": "CheckBox",
+          "id": "checkBox_01",
+          "checked": "@logic/logic_state2",
+          "width": -1,
+          "height": -1,
+          "listener": "stateChange",
+          "listenerDesc": "CheckBox state changed: "
+        }
+      ]
+    },
+    {
+      "viewType": "Spacer",
+      "width": -2,
+      "background": "@color/darkGreen",
+      "height": 4
+    },
+    {
+      "viewType": "RecyclerView",
+      "id": "recyclerViewDemo1",
+      "width": -1,
+      "height": 0,
+      "weight": 1,
+      "padding": 12,
+      "divider": 4,
+      "manager": "linear",
+      "background": "@color/white",
+      "orientation": "vertical",
+      "layout": "item1.json"
+    },
+    {
+      "viewType": "isdnBottomBar",
+      "width": -1,
+      "height": 60,
+      "marginTop": 12,
+      "elevation": 4,
+      "background": "#1B9D84",
+      "child": [
+        {
+          "viewType": "TextView",
+          "width": 0,
+          "height": 46,
+          "text": "加载列表1",
+          "textColor": "#333333",
+          "fontWeight": "normal",
+          "cornerRadius": 6,
+          "marginRight": 12,
+          "weight": 1,
+          "background": "#eaeaea",
+          "actionDesc": "MainActivity",
+          "action": "@userfunc/loadListData"
+        },
+        {
+          "viewType": "TextView",
+          "width": 0,
+          "height": 46,
+          "text": "加载列表2",
+          "textSize": 16,
+          "textColor": "#333333",
+          "background": "#eaeaea",
+          "cornerRadius": 6,
+          "weight": 1,
+          "actionDesc": "MainActivity",
+          "action": "@userfunc/loadListData2",
+          "fontWeight": "bold"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "colorName": "black",
+    "colorHex": "#000000"
+  },
+  {
+    "colorName": "white",
+    "colorHex": "#FFFFFF"
+  },
+  {
+    "colorName": "orange",
+    "colorHex": "#ff9500"
+  },
+  {
+    "colorName": "red",
+    "colorHex": "#FF0000"
+  },
+  {
+    "colorName": "green",
+    "colorHex": "#00FF00"
+  },
+  {
+    "colorName": "blue",
+    "colorHex": "#0000FF"
+  },
+  {
+    "colorName": "yellow",
+    "colorHex": "#FFFF00"
+  },
+  {
+    "colorName": "purple",
+    "colorHex": "#800080"
+  },
+  {
+    "colorName": "pink",
+    "colorHex": "#FFC0CB"
+  },
+  {
+    "colorName": "gray",
+    "colorHex": "#808080"
+  },
+  {
+    "colorName": "lightBlue",
+    "colorHex": "#ADD8E6"
+  },
+  {
+    "colorName": "darkGreen",
+    "colorHex": "#006400"
+  },
+  {
+    "colorName": "brown",
+    "colorHex": "#A52A2A"
+  },
+  {
+    "colorName": "navy",
+    "colorHex": "#000080"
+  },
+  {
+    "colorName": "turquoise",
+    "colorHex": "#40E0D0"
+  },
+  {
+    "colorName": "silver",
+    "colorHex": "#C0C0C0"
+  },
+  {
+    "colorName": "maroon",
+    "colorHex": "#800000"
+  },
+  {
+    "colorName": "lime",
+    "colorHex": "#00FF00"
+  }
+]
